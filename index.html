@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dad Joke Comics — POW!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="halftone"></div>
+
+  <header class="masthead">
+    <span class="issue">Vol. 1 — Issue Dad</span>
+    <h1 class="title">DAD JOKE<br /><span class="title-accent">COMICS</span></h1>
+    <p class="tagline">So bad they're legendary.</p>
+  </header>
+
+  <main class="comic-panel">
+    <div class="panel-frame">
+      <div class="speech-bubble" id="joke-bubble" aria-live="polite">
+        <p class="joke-setup" id="joke-setup">Ready for maximum groan power?</p>
+        <p class="joke-punchline hidden" id="joke-punchline"></p>
+      </div>
+
+      <div class="burst hidden" id="burst" aria-hidden="true">GROAN!</div>
+
+      <button type="button" class="comic-btn" id="joke-btn">
+        <span class="btn-text">Generate Dad Joke</span>
+        <span class="btn-shine"></span>
+      </button>
+
+      <p class="hint" id="hint">One click. One joke. Zero dignity.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>© Dad Joke Industries</span>
+    <span class="footer-pow">POW!</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
